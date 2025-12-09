@@ -1,9 +1,9 @@
 @extends('layouts.admin')
 @section('content')
 <div class="card">
-    <div class="card-header">
-        {{ trans('global.show') }} {{ trans('cruds.permission.title_singular') }}
-    </div>
+        <div class="card-header">
+            {{ trans('global.show') }} {{ trans('cruds.permission.title_singular') }}
+        </div>
 
     <div class="card-body">
         <table class="table table-striped table-bordered">
